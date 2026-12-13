@@ -90,6 +90,8 @@ Check status с `failed` на `passed`.
 [План ревью](docs/review-plan.md) содержит цели, измеримые критерии,
 ролей участников и правила эскалации спорных решений. В план включены
 точность расчетов, защита от фрода и порог покрытия тестами выше 80%.
+Открытый Pull Request:
+[feature/review-plan → develop](https://github.com/denzer14/lab1-comprehensive-denzer14/pull/1)
 
 ## 6. Заключение
 
