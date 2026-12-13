@@ -49,7 +49,8 @@ ACID-транзакциям, потому что при списании бал�
 - `feature/qa-gates` — CI и контроль качества;
 - `feature/review-plan` — UML и план ревью.
 
-Ссылка на репозиторий будет добавлена после публикации.
+Репозиторий:
+[https://github.com/denzer14/lab1-comprehensive-denzer14](https://github.com/denzer14/lab1-comprehensive-denzer14)
 
 ### 3.2. Контроль доступа
 
